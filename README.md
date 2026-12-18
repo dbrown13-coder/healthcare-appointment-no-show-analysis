@@ -62,3 +62,21 @@ This observational analysis identifies patterns but does not establish causation
 
 ## About the Author
 Public Health student at California State University, East Bay, with interests in healthcare analytics, clinical informatics, and improving patient outcomes through data-driven decision-making.
+
+## Dashboard Preview
+
+![Healthcare Dashboard](healthcare-dashboard.png..png)
+
+## Data Visualizations
+
+### Appointment Attendance Breakdown
+
+![Appointment Attendance](appointment-attendance.png)
+
+### No-Show Rate by Day of Week
+
+![Weekday Analysis](weekday-analysis.png)
+
+### Top 10 Neighborhoods by No-Show Rate
+
+![Neighborhood Analysis](%20neighborhood-analysis.png)
