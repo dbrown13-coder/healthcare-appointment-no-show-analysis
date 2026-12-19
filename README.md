@@ -80,3 +80,14 @@ Public Health student at California State University, East Bay, with interests i
 ### Top 10 Neighborhoods by No-Show Rate
 
 ![Neighborhood Analysis](%20neighborhood-analysis.png)
+
+## Dataset Source
+
+- **Dataset:** Medical Appointment No Shows
+- **Author:** Joni Hoppen / Aquarela Analytics
+- **Source:** [Kaggle](https://www.kaggle.com/datasets/joniarroba/noshowappointments)
+- **License:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- **Original records:** 110,527
+- **Records after cleaning:** 110,521
+
+The dataset was cleaned, filtered, and aggregated using SQL for educational and noncommercial portfolio purposes. Adapted dataset materials are shared under the original license.
